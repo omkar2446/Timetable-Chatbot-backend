@@ -1,0 +1,857 @@
+{
+  "users": [
+    {
+      "name": "omkar",
+      "role": "student",
+      "className": "SecondYear_A",
+      "timetableMode": "template",
+      "updatedAt": "2026-04-11T03:43:51"
+    },
+    {
+      "name": "omakr",
+      "role": "student",
+      "className": "SecondYear_A",
+      "timetableMode": "template",
+      "updatedAt": "2026-04-11T02:59:53"
+    },
+    {
+      "name": "omkaar",
+      "role": "student",
+      "className": "SecondYear_A",
+      "timetableMode": "template",
+      "updatedAt": "2026-04-11T03:48:33"
+    }
+  ],
+  "timetable": {
+    "SecondYear_A": {
+      "Monday": [
+        {
+          "time": "09:30 AM",
+          "subject": "MIL",
+          "teacher": "Mr. V. D. Gholap",
+          "day": "Monday"
+        },
+        {
+          "time": "10:25 AM",
+          "subject": "IOT",
+          "teacher": "Mr. S. D. Jondhale",
+          "day": "Monday"
+        },
+        {
+          "time": "12:25 PM",
+          "subject": "DM",
+          "teacher": "Mr. R. V. Tambe",
+          "day": "Monday"
+        },
+        {
+          "time": "02:15 PM",
+          "subject": "DM",
+          "teacher": "Mr. R. V. Tambe",
+          "day": "Monday"
+        },
+        {
+          "time": "03:10 PM",
+          "subject": "EPD",
+          "teacher": "Mr. P. B. Vikhe",
+          "day": "Monday"
+        }
+      ],
+      "Tuesday": [
+        {
+          "time": "09:30 AM",
+          "subject": "COM",
+          "teacher": "Mr. P. B. Vikhe",
+          "day": "Tuesday"
+        },
+        {
+          "time": "10:25 AM",
+          "subject": "OE II",
+          "teacher": "Ms. M. R. Parkhe",
+          "day": "Tuesday"
+        },
+        {
+          "time": "02:15 PM",
+          "subject": "ES",
+          "teacher": "Ms. A. B. Gulve",
+          "day": "Tuesday"
+        },
+        {
+          "time": "03:10 PM",
+          "subject": "ES",
+          "teacher": "Ms. A. B. Gulve",
+          "day": "Tuesday"
+        }
+      ],
+      "Wednesday": [
+        {
+          "time": "09:30 AM",
+          "subject": "DM",
+          "teacher": "Mr. R. V. Tambe",
+          "day": "Wednesday"
+        },
+        {
+          "time": "10:25 AM",
+          "subject": "DBMS",
+          "teacher": "Dr. M. R. Bendre",
+          "day": "Wednesday"
+        },
+        {
+          "time": "12:25 PM",
+          "subject": "OE II",
+          "teacher": "Ms. M. R. Parkhe",
+          "day": "Wednesday"
+        },
+        {
+          "time": "02:15 PM",
+          "subject": "Library",
+          "teacher": "-",
+          "day": "Wednesday"
+        }
+      ],
+      "Thursday": [
+        {
+          "time": "09:30 AM",
+          "subject": "DBMS",
+          "teacher": "Dr. M. R. Bendre",
+          "day": "Thursday"
+        },
+        {
+          "time": "10:25 AM",
+          "subject": "DBMS",
+          "teacher": "Dr. M. R. Bendre",
+          "day": "Thursday"
+        },
+        {
+          "time": "12:25 PM",
+          "subject": "COM",
+          "teacher": "Mr. P. B. Vikhe",
+          "day": "Thursday"
+        },
+        {
+          "time": "02:15 PM",
+          "subject": "IOT",
+          "teacher": "Mr. S. D. Jondhale",
+          "day": "Thursday"
+        }
+      ],
+      "Friday": [
+        {
+          "time": "09:30 AM",
+          "subject": "MIL",
+          "teacher": "Mr. V. D. Gholap",
+          "day": "Friday"
+        },
+        {
+          "time": "10:25 AM",
+          "subject": "MIL",
+          "teacher": "Mr. V. D. Gholap",
+          "day": "Friday"
+        }
+      ],
+      "Saturday": []
+    },
+    "SecondYear_B": {
+      "Monday": [
+        {
+          "time": "09:30 AM",
+          "subject": "DBMS",
+          "teacher": "Ms. M. R. Parkhe",
+          "day": "Monday"
+        },
+        {
+          "time": "10:25 AM",
+          "subject": "COM",
+          "teacher": "Mr. P. B. Vikhe",
+          "day": "Monday"
+        },
+        {
+          "time": "12:25 PM",
+          "subject": "IOT",
+          "teacher": "Mr. D. S. Rakshe",
+          "day": "Monday"
+        },
+        {
+          "time": "02:15 PM",
+          "subject": "EPD",
+          "teacher": "Mr. K. D. Tamhane",
+          "day": "Monday"
+        },
+        {
+          "time": "03:10 PM",
+          "subject": "Library",
+          "teacher": "-",
+          "day": "Monday"
+        }
+      ],
+      "Tuesday": [
+        {
+          "time": "09:30 AM",
+          "subject": "OE II",
+          "teacher": "Ms. K. S. Pulate",
+          "day": "Tuesday"
+        },
+        {
+          "time": "10:25 AM",
+          "subject": "DM",
+          "teacher": "Ms. K. A. Yadav",
+          "day": "Tuesday"
+        },
+        {
+          "time": "12:25 PM",
+          "subject": "OE II",
+          "teacher": "Ms. K. S. Pulate",
+          "day": "Tuesday"
+        },
+        {
+          "time": "02:15 PM",
+          "subject": "DBMS",
+          "teacher": "Ms. M. R. Parkhe",
+          "day": "Tuesday"
+        }
+      ],
+      "Wednesday": [
+        {
+          "time": "09:30 AM",
+          "subject": "ES",
+          "teacher": "Ms. A. B. Gulve",
+          "day": "Wednesday"
+        },
+        {
+          "time": "10:25 AM",
+          "subject": "ES",
+          "teacher": "Ms. A. B. Gulve",
+          "day": "Wednesday"
+        },
+        {
+          "time": "12:25 PM",
+          "subject": "IOT",
+          "teacher": "Mr. D. S. Rakshe",
+          "day": "Wednesday"
+        },
+        {
+          "time": "02:15 PM",
+          "subject": "COM",
+          "teacher": "Mr. P. B. Vikhe",
+          "day": "Wednesday"
+        }
+      ],
+      "Thursday": [
+        {
+          "time": "09:30 AM",
+          "subject": "MIL",
+          "teacher": "Mr. B. D. Gulve",
+          "day": "Thursday"
+        },
+        {
+          "time": "10:25 AM",
+          "subject": "DM",
+          "teacher": "Ms. K. A. Yadav",
+          "day": "Thursday"
+        },
+        {
+          "time": "12:25 PM",
+          "subject": "DBMS",
+          "teacher": "Ms. M. R. Parkhe",
+          "day": "Thursday"
+        },
+        {
+          "time": "02:15 PM",
+          "subject": "DM",
+          "teacher": "Ms. K. A. Yadav",
+          "day": "Thursday"
+        }
+      ],
+      "Friday": [
+        {
+          "time": "11:30 AM",
+          "subject": "MIL",
+          "teacher": "Mr. B. D. Gulve",
+          "day": "Friday"
+        },
+        {
+          "time": "12:25 PM",
+          "subject": "MIL",
+          "teacher": "Mr. B. D. Gulve",
+          "day": "Friday"
+        }
+      ],
+      "Saturday": []
+    },
+    "ThirdYear": {
+      "Monday": [
+        {
+          "time": "10:25 AM",
+          "subject": "AI",
+          "teacher": "Mr. D. S. Rakshe",
+          "day": "Monday"
+        },
+        {
+          "time": "11:30 AM",
+          "subject": "WT",
+          "teacher": "Mr. S. D. Jondhale",
+          "day": "Monday"
+        },
+        {
+          "time": "12:25 PM",
+          "subject": "ELE II",
+          "teacher": "Mr. B. B. Vikhe",
+          "day": "Monday"
+        },
+        {
+          "time": "02:15 PM",
+          "subject": "DSBDA",
+          "teacher": "Ms. K. S. Pulate",
+          "day": "Monday"
+        },
+        {
+          "time": "03:10 PM",
+          "subject": "DSBDA",
+          "teacher": "Ms. K. S. Pulate",
+          "day": "Monday"
+        }
+      ],
+      "Tuesday": [
+        {
+          "time": "10:25 AM",
+          "subject": "WT",
+          "teacher": "Mr. S. D. Jondhale",
+          "day": "Tuesday"
+        },
+        {
+          "time": "11:30 AM",
+          "subject": "WT",
+          "teacher": "Mr. S. D. Jondhale",
+          "day": "Tuesday"
+        },
+        {
+          "time": "12:25 PM",
+          "subject": "AI",
+          "teacher": "Mr. D. S. Rakshe",
+          "day": "Tuesday"
+        },
+        {
+          "time": "02:15 PM",
+          "subject": "ELE II",
+          "teacher": "Mr. B. B. Vikhe",
+          "day": "Tuesday"
+        },
+        {
+          "time": "03:10 PM",
+          "subject": "Library",
+          "teacher": "-",
+          "day": "Tuesday"
+        }
+      ],
+      "Wednesday": [
+        {
+          "time": "10:25 AM",
+          "subject": "AI",
+          "teacher": "Mr. D. S. Rakshe",
+          "day": "Wednesday"
+        },
+        {
+          "time": "11:30 AM",
+          "subject": "WT",
+          "teacher": "Mr. S. D. Jondhale",
+          "day": "Wednesday"
+        },
+        {
+          "time": "12:25 PM",
+          "subject": "DSBDA",
+          "teacher": "Ms. K. S. Pulate",
+          "day": "Wednesday"
+        },
+        {
+          "time": "02:15 PM",
+          "subject": "ELE II",
+          "teacher": "Mr. B. B. Vikhe",
+          "day": "Wednesday"
+        }
+      ],
+      "Thursday": [
+        {
+          "time": "10:25 AM",
+          "subject": "DSBDA",
+          "teacher": "Ms. K. S. Pulate",
+          "day": "Thursday"
+        },
+        {
+          "time": "11:30 AM",
+          "subject": "Aptitude",
+          "teacher": "Mr. G. B. Kote",
+          "day": "Thursday"
+        },
+        {
+          "time": "12:25 PM",
+          "subject": "ELE II",
+          "teacher": "Mr. B. B. Vikhe",
+          "day": "Thursday"
+        },
+        {
+          "time": "02:15 PM",
+          "subject": "AI",
+          "teacher": "Mr. D. S. Rakshe",
+          "day": "Thursday"
+        }
+      ],
+      "Friday": [
+        {
+          "time": "10:25 AM",
+          "subject": "ELE II",
+          "teacher": "Mr. B. B. Vikhe",
+          "day": "Friday"
+        },
+        {
+          "time": "11:30 AM",
+          "subject": "DSBDA",
+          "teacher": "Ms. K. S. Pulate",
+          "day": "Friday"
+        },
+        {
+          "time": "12:25 PM",
+          "subject": "WT",
+          "teacher": "Mr. S. D. Jondhale",
+          "day": "Friday"
+        },
+        {
+          "time": "02:15 PM",
+          "subject": "AI",
+          "teacher": "Mr. D. S. Rakshe",
+          "day": "Friday"
+        }
+      ],
+      "Saturday": []
+    },
+    "FourthYear": {
+      "Monday": [],
+      "Tuesday": [],
+      "Wednesday": [],
+      "Thursday": [],
+      "Friday": [],
+      "Saturday": []
+    }
+  },
+  "customTimetable": {},
+  "teacherSchedule": [
+    {
+      "time": "09:30 AM",
+      "subject": "MIL",
+      "teacher": "Mr. V. D. Gholap",
+      "day": "Monday",
+      "className": "SecondYear_A"
+    },
+    {
+      "time": "09:30 AM",
+      "subject": "COM",
+      "teacher": "Mr. P. B. Vikhe",
+      "day": "Tuesday",
+      "className": "SecondYear_A"
+    },
+    {
+      "time": "09:30 AM",
+      "subject": "DM",
+      "teacher": "Mr. R. V. Tambe",
+      "day": "Wednesday",
+      "className": "SecondYear_A"
+    },
+    {
+      "time": "09:30 AM",
+      "subject": "DBMS",
+      "teacher": "Dr. M. R. Bendre",
+      "day": "Thursday",
+      "className": "SecondYear_A"
+    },
+    {
+      "time": "09:30 AM",
+      "subject": "MIL",
+      "teacher": "Mr. V. D. Gholap",
+      "day": "Friday",
+      "className": "SecondYear_A"
+    },
+    {
+      "time": "09:30 AM",
+      "subject": "DBMS",
+      "teacher": "Ms. M. R. Parkhe",
+      "day": "Monday",
+      "className": "SecondYear_B"
+    },
+    {
+      "time": "09:30 AM",
+      "subject": "OE II",
+      "teacher": "Ms. K. S. Pulate",
+      "day": "Tuesday",
+      "className": "SecondYear_B"
+    },
+    {
+      "time": "09:30 AM",
+      "subject": "ES",
+      "teacher": "Ms. A. B. Gulve",
+      "day": "Wednesday",
+      "className": "SecondYear_B"
+    },
+    {
+      "time": "09:30 AM",
+      "subject": "MIL",
+      "teacher": "Mr. B. D. Gulve",
+      "day": "Thursday",
+      "className": "SecondYear_B"
+    },
+    {
+      "time": "10:25 AM",
+      "subject": "IOT",
+      "teacher": "Mr. S. D. Jondhale",
+      "day": "Monday",
+      "className": "SecondYear_A"
+    },
+    {
+      "time": "10:25 AM",
+      "subject": "OE II",
+      "teacher": "Ms. M. R. Parkhe",
+      "day": "Tuesday",
+      "className": "SecondYear_A"
+    },
+    {
+      "time": "10:25 AM",
+      "subject": "DBMS",
+      "teacher": "Dr. M. R. Bendre",
+      "day": "Wednesday",
+      "className": "SecondYear_A"
+    },
+    {
+      "time": "10:25 AM",
+      "subject": "DBMS",
+      "teacher": "Dr. M. R. Bendre",
+      "day": "Thursday",
+      "className": "SecondYear_A"
+    },
+    {
+      "time": "10:25 AM",
+      "subject": "MIL",
+      "teacher": "Mr. V. D. Gholap",
+      "day": "Friday",
+      "className": "SecondYear_A"
+    },
+    {
+      "time": "10:25 AM",
+      "subject": "COM",
+      "teacher": "Mr. P. B. Vikhe",
+      "day": "Monday",
+      "className": "SecondYear_B"
+    },
+    {
+      "time": "10:25 AM",
+      "subject": "DM",
+      "teacher": "Ms. K. A. Yadav",
+      "day": "Tuesday",
+      "className": "SecondYear_B"
+    },
+    {
+      "time": "10:25 AM",
+      "subject": "ES",
+      "teacher": "Ms. A. B. Gulve",
+      "day": "Wednesday",
+      "className": "SecondYear_B"
+    },
+    {
+      "time": "10:25 AM",
+      "subject": "DM",
+      "teacher": "Ms. K. A. Yadav",
+      "day": "Thursday",
+      "className": "SecondYear_B"
+    },
+    {
+      "time": "10:25 AM",
+      "subject": "AI",
+      "teacher": "Mr. D. S. Rakshe",
+      "day": "Monday",
+      "className": "ThirdYear"
+    },
+    {
+      "time": "10:25 AM",
+      "subject": "WT",
+      "teacher": "Mr. S. D. Jondhale",
+      "day": "Tuesday",
+      "className": "ThirdYear"
+    },
+    {
+      "time": "10:25 AM",
+      "subject": "AI",
+      "teacher": "Mr. D. S. Rakshe",
+      "day": "Wednesday",
+      "className": "ThirdYear"
+    },
+    {
+      "time": "10:25 AM",
+      "subject": "DSBDA",
+      "teacher": "Ms. K. S. Pulate",
+      "day": "Thursday",
+      "className": "ThirdYear"
+    },
+    {
+      "time": "10:25 AM",
+      "subject": "ELE II",
+      "teacher": "Mr. B. B. Vikhe",
+      "day": "Friday",
+      "className": "ThirdYear"
+    },
+    {
+      "time": "11:30 AM",
+      "subject": "MIL",
+      "teacher": "Mr. B. D. Gulve",
+      "day": "Friday",
+      "className": "SecondYear_B"
+    },
+    {
+      "time": "11:30 AM",
+      "subject": "WT",
+      "teacher": "Mr. S. D. Jondhale",
+      "day": "Monday",
+      "className": "ThirdYear"
+    },
+    {
+      "time": "11:30 AM",
+      "subject": "WT",
+      "teacher": "Mr. S. D. Jondhale",
+      "day": "Tuesday",
+      "className": "ThirdYear"
+    },
+    {
+      "time": "11:30 AM",
+      "subject": "WT",
+      "teacher": "Mr. S. D. Jondhale",
+      "day": "Wednesday",
+      "className": "ThirdYear"
+    },
+    {
+      "time": "11:30 AM",
+      "subject": "Aptitude",
+      "teacher": "Mr. G. B. Kote",
+      "day": "Thursday",
+      "className": "ThirdYear"
+    },
+    {
+      "time": "11:30 AM",
+      "subject": "DSBDA",
+      "teacher": "Ms. K. S. Pulate",
+      "day": "Friday",
+      "className": "ThirdYear"
+    },
+    {
+      "time": "12:25 PM",
+      "subject": "DM",
+      "teacher": "Mr. R. V. Tambe",
+      "day": "Monday",
+      "className": "SecondYear_A"
+    },
+    {
+      "time": "12:25 PM",
+      "subject": "OE II",
+      "teacher": "Ms. M. R. Parkhe",
+      "day": "Wednesday",
+      "className": "SecondYear_A"
+    },
+    {
+      "time": "12:25 PM",
+      "subject": "COM",
+      "teacher": "Mr. P. B. Vikhe",
+      "day": "Thursday",
+      "className": "SecondYear_A"
+    },
+    {
+      "time": "12:25 PM",
+      "subject": "IOT",
+      "teacher": "Mr. D. S. Rakshe",
+      "day": "Monday",
+      "className": "SecondYear_B"
+    },
+    {
+      "time": "12:25 PM",
+      "subject": "OE II",
+      "teacher": "Ms. K. S. Pulate",
+      "day": "Tuesday",
+      "className": "SecondYear_B"
+    },
+    {
+      "time": "12:25 PM",
+      "subject": "IOT",
+      "teacher": "Mr. D. S. Rakshe",
+      "day": "Wednesday",
+      "className": "SecondYear_B"
+    },
+    {
+      "time": "12:25 PM",
+      "subject": "DBMS",
+      "teacher": "Ms. M. R. Parkhe",
+      "day": "Thursday",
+      "className": "SecondYear_B"
+    },
+    {
+      "time": "12:25 PM",
+      "subject": "MIL",
+      "teacher": "Mr. B. D. Gulve",
+      "day": "Friday",
+      "className": "SecondYear_B"
+    },
+    {
+      "time": "12:25 PM",
+      "subject": "ELE II",
+      "teacher": "Mr. B. B. Vikhe",
+      "day": "Monday",
+      "className": "ThirdYear"
+    },
+    {
+      "time": "12:25 PM",
+      "subject": "AI",
+      "teacher": "Mr. D. S. Rakshe",
+      "day": "Tuesday",
+      "className": "ThirdYear"
+    },
+    {
+      "time": "12:25 PM",
+      "subject": "DSBDA",
+      "teacher": "Ms. K. S. Pulate",
+      "day": "Wednesday",
+      "className": "ThirdYear"
+    },
+    {
+      "time": "12:25 PM",
+      "subject": "ELE II",
+      "teacher": "Mr. B. B. Vikhe",
+      "day": "Thursday",
+      "className": "ThirdYear"
+    },
+    {
+      "time": "12:25 PM",
+      "subject": "WT",
+      "teacher": "Mr. S. D. Jondhale",
+      "day": "Friday",
+      "className": "ThirdYear"
+    },
+    {
+      "time": "02:15 PM",
+      "subject": "DM",
+      "teacher": "Mr. R. V. Tambe",
+      "day": "Monday",
+      "className": "SecondYear_A"
+    },
+    {
+      "time": "02:15 PM",
+      "subject": "ES",
+      "teacher": "Ms. A. B. Gulve",
+      "day": "Tuesday",
+      "className": "SecondYear_A"
+    },
+    {
+      "time": "02:15 PM",
+      "subject": "Library",
+      "teacher": "-",
+      "day": "Wednesday",
+      "className": "SecondYear_A"
+    },
+    {
+      "time": "02:15 PM",
+      "subject": "IOT",
+      "teacher": "Mr. S. D. Jondhale",
+      "day": "Thursday",
+      "className": "SecondYear_A"
+    },
+    {
+      "time": "02:15 PM",
+      "subject": "EPD",
+      "teacher": "Mr. K. D. Tamhane",
+      "day": "Monday",
+      "className": "SecondYear_B"
+    },
+    {
+      "time": "02:15 PM",
+      "subject": "DBMS",
+      "teacher": "Ms. M. R. Parkhe",
+      "day": "Tuesday",
+      "className": "SecondYear_B"
+    },
+    {
+      "time": "02:15 PM",
+      "subject": "COM",
+      "teacher": "Mr. P. B. Vikhe",
+      "day": "Wednesday",
+      "className": "SecondYear_B"
+    },
+    {
+      "time": "02:15 PM",
+      "subject": "DM",
+      "teacher": "Ms. K. A. Yadav",
+      "day": "Thursday",
+      "className": "SecondYear_B"
+    },
+    {
+      "time": "02:15 PM",
+      "subject": "DSBDA",
+      "teacher": "Ms. K. S. Pulate",
+      "day": "Monday",
+      "className": "ThirdYear"
+    },
+    {
+      "time": "02:15 PM",
+      "subject": "ELE II",
+      "teacher": "Mr. B. B. Vikhe",
+      "day": "Tuesday",
+      "className": "ThirdYear"
+    },
+    {
+      "time": "02:15 PM",
+      "subject": "ELE II",
+      "teacher": "Mr. B. B. Vikhe",
+      "day": "Wednesday",
+      "className": "ThirdYear"
+    },
+    {
+      "time": "02:15 PM",
+      "subject": "AI",
+      "teacher": "Mr. D. S. Rakshe",
+      "day": "Thursday",
+      "className": "ThirdYear"
+    },
+    {
+      "time": "02:15 PM",
+      "subject": "AI",
+      "teacher": "Mr. D. S. Rakshe",
+      "day": "Friday",
+      "className": "ThirdYear"
+    },
+    {
+      "time": "03:10 PM",
+      "subject": "EPD",
+      "teacher": "Mr. P. B. Vikhe",
+      "day": "Monday",
+      "className": "SecondYear_A"
+    },
+    {
+      "time": "03:10 PM",
+      "subject": "ES",
+      "teacher": "Ms. A. B. Gulve",
+      "day": "Tuesday",
+      "className": "SecondYear_A"
+    },
+    {
+      "time": "03:10 PM",
+      "subject": "Library",
+      "teacher": "-",
+      "day": "Monday",
+      "className": "SecondYear_B"
+    },
+    {
+      "time": "03:10 PM",
+      "subject": "DSBDA",
+      "teacher": "Ms. K. S. Pulate",
+      "day": "Monday",
+      "className": "ThirdYear"
+    },
+    {
+      "time": "03:10 PM",
+      "subject": "Library",
+      "teacher": "-",
+      "day": "Tuesday",
+      "className": "ThirdYear"
+    }
+  ]
+}
