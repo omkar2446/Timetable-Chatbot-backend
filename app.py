@@ -32,6 +32,11 @@ QUERY_CORRECTIONS = {
     "mondag": "monday",
     "monady": "monday",
     "mnday": "monday",
+    "teusday": "tuesday",
+    "tusday": "tuesday",
+    "wednsday": "wednesday",
+    "wensday": "wednesday",
+    "thurday": "thursday",
     "tuday": "today",
     "todai": "today",
 }
@@ -364,7 +369,7 @@ def extract_teacher_name(message: str, lectures: list[dict[str, Any]]) -> str | 
     lowered = normalize_query_text(message)
     candidates = sorted({lecture["teacher"] for lecture in lectures if lecture.get("teacher")}, key=len, reverse=True)
     for teacher in candidates:
-        if teacher.lower() in lowered:
+        if has_keyword(lowered, teacher.lower()):
             return teacher
     message_tokens = {
         token
@@ -390,7 +395,7 @@ def extract_subject_name(message: str, lectures: list[dict[str, Any]]) -> str | 
     lowered = normalize_query_text(message)
     candidates = sorted({lecture["subject"] for lecture in lectures if lecture.get("subject")}, key=len, reverse=True)
     for subject in candidates:
-        if subject.lower() in lowered:
+        if has_keyword(lowered, subject.lower()):
             return subject
     message_tokens = {
         token
@@ -415,7 +420,12 @@ def extract_subject_name(message: str, lectures: list[dict[str, Any]]) -> str | 
 def has_keyword(message: str, keyword: str) -> bool:
     if " " in keyword:
         return keyword in message
-    return re.search(rf"\b{re.escape(keyword)}\b", message) is not None
+    if re.search(rf"\b{re.escape(keyword)}\b", message) is not None:
+        return True
+    if len(keyword) >= 4:
+        tokens = re.findall(r"[a-z0-9]+", message.lower())
+        return len(get_close_matches(keyword.lower(), tokens, n=1, cutoff=0.8)) > 0
+    return False
 
 
 def has_any_keyword(message: str, keywords: list[str]) -> bool:
@@ -460,7 +470,7 @@ def get_occurrence_sort_key(lecture: dict[str, Any], reference_day: str, referen
 
 def build_greeting() -> str:
     current_hour = datetime.now().hour
-    if 5 <= current_hour < 12:
+    if current_hour < 12:
         return "Good Morning ☀️"
     if 12 <= current_hour < 17:
         return "Good Afternoon 🌤️"
@@ -658,16 +668,7 @@ def chat_response(data: dict[str, Any], message: str, user: dict[str, Any]) -> d
             }
         return {"reply": f"I could not find a lecture around that time on {requested_day}.", "today": requested_day, "todaySchedule": annotated["lectures"], "currentLecture": annotated["currentLecture"], "nextLecture": annotated["nextLecture"]}
 
-    if has_any_keyword(lowered, ["today", "schedule"]):
-        return {
-            "reply": format_schedule_summary(requested_day, annotated["lectures"], role),
-            "today": requested_day,
-            "todaySchedule": annotated["lectures"],
-            "currentLecture": annotated["currentLecture"],
-            "nextLecture": annotated["nextLecture"],
-        }
-
-    if explicit_day_requested and not time_query and not teacher_name and has_any_keyword(lowered, ["lecture", "lectures", "class", "classes"]):
+    if explicit_day_requested or has_any_keyword(lowered, ["schedule", "timetable", "lecture", "lectures", "class", "classes", "day"]):
         return {
             "reply": format_schedule_summary(requested_day, annotated["lectures"], role),
             "today": requested_day,
